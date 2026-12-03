@@ -27,7 +27,11 @@
         "url": "https://github.com/jove-rina/rinova-dsh-subagent-model-badge"
       },
       "metadata": {
-        "keywords": ["subagent", "model", "ui"],
+        "keywords": [
+          "subagent",
+          "model",
+          "ui"
+        ],
         "labels": []
       },
       "versions": [
@@ -37,7 +41,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/jove-rina/rinova-dsh-subagent-model-badge.git",
-            "commit": "49b22e814816effdc28704d21b2339db46313f49"
+            "commit": "d37e5f4a6c7b8ad80392519923c110fd86e0c784"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.5 <0.3.0"
