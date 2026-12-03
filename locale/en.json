@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Subagent model badge",
+    "description": "Shows the provider and model a session or subagent conversation is actually using, right above its composer. The Host projects each session's effective route from its request headers, so subagents that inherited the parent's model are labeled too. The badge hides until a route is known and does not change any model selection.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,3 @@
+- insert:
+    - id: rinova-subagent-model-badge
+      name: '@rinova/dsh-subagent-model-badge'
