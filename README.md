@@ -11,20 +11,22 @@ Shows the provider/model a DSH conversation is actually running, in a small pill
 
 Requirements: DSH `>=0.2.2-rc.5 <0.3.0` with a Web or Desktop profile.
 
-### From the plugin market index (recommended)
-
-1. Open **Plugins** in the sidebar and switch on **Custom plugin indexes** under **Experimental plugins**.
-2. Open the **Discover** tab, choose **Add index source**, and enter:
+Open **Plugins** in the sidebar, choose **Install plugin**, and enter the GitHub repository address:
 
 ```
-https://raw.githubusercontent.com/jove-rina/rinova-dsh-subagent-model-badge/main/index.json
+https://github.com/jove-rina/rinova-dsh-subagent-model-badge
 ```
 
-3. Search for **Subagent model badge**, open the entry, and choose **Install**.
+The equivalent package spec is:
 
-### From the package
+```
+github:jove-rina/rinova-dsh-subagent-model-badge
+```
 
-Use the Plugins install dialog with the exact spec `@rinova/dsh-subagent-model-badge@1.0.0`, or install a checkout directory with **Add plugin**.
+A registry install works too: `npm i @rinova/dsh-subagent-model-badge`.
+
+Restart DSH after installing so the Web Client bundle is served.
+
 
 ## How it works
 

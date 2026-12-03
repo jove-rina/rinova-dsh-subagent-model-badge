@@ -17,6 +17,16 @@ The Host half registers a client-visible Session projection, `subagentModel`. It
 
 The Client half registers one `conversation.input.dock` entry. It reads the current Session's route through the standard projection seat, reads the parent catalog from `subagentCatalog`, and reads each child's route from Session summary values (refreshing the child's projections when a value is missing). Selecting a row navigates with the child's subagent address.
 
+## Install
+
+In DSH, open **Plugins** → **Install plugin** and enter the GitHub repository:
+
+```
+https://github.com/jove-rina/rinova-dsh-subagent-model-badge
+```
+
+Restart DSH after installing.
+
 ## Requirements
 
 - DSH `>=0.2.2-rc.5 <0.3.0`.
