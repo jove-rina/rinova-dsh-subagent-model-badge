@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Rinova DSH plugins",
+    "zh": "Rinova DSH 插件"
+  },
+  "description": {
+    "en": "Plugins by rinova for DeepSeek Harness.",
+    "zh": "rinova 为 DeepSeek Harness 提供的插件。"
+  },
+  "metadata": {},
+  "plugins": [
+    {
+      "name": "@rinova/dsh-subagent-model-badge",
+      "title": {
+        "en": "Subagent model badge",
+        "zh": "子智能体模型标签"
+      },
+      "description": {
+        "en": "Shows the provider/model each session and subagent conversation actually uses, with a subagent model dropdown.",
+        "zh": "显示每个会话与子智能体实际使用的 provider/模型，并提供子智能体模型下拉列表。"
+      },
+      "icon": "https://raw.githubusercontent.com/jove-rina/rinova-dsh-subagent-model-badge/main/icon.svg",
+      "author": "jove-rina",
+      "homepage": "https://github.com/jove-rina/rinova-dsh-subagent-model-badge",
+      "repository": {
+        "url": "https://github.com/jove-rina/rinova-dsh-subagent-model-badge"
+      },
+      "metadata": {
+        "keywords": ["subagent", "model", "ui"],
+        "labels": []
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796266635,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/jove-rina/rinova-dsh-subagent-model-badge.git",
+            "commit": "49b22e814816effdc28704d21b2339db46313f49"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5 <0.3.0"
+          }
+        }
+      ]
+    }
+  ]
+}
